@@ -1,0 +1,42 @@
+/* Safe AI Heidelberg – additions on top of the Squarespace styles (assets/css/) */
+
+/* Top navigation bar, styled like the old Squarespace "Get Involved" header */
+.saihei-nav {
+  background: #0b6979;
+  color: #fff;
+  font-family: 'Libre Baskerville', Georgia, serif;
+  position: relative;
+  z-index: 10;
+}
+.saihei-nav__inner {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 18px 4vw;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+.saihei-nav__brand { display: block; line-height: 0; }
+.saihei-nav__brand img { height: 52px; width: auto; }
+.saihei-nav__links { display: flex; flex-wrap: wrap; gap: 8px 30px; }
+.saihei-nav__links a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
+}
+.saihei-nav__links a:hover,
+.saihei-nav__links a[aria-current="page"] { border-bottom-color: #fff; }
+
+@media (max-width: 640px) {
+  .saihei-nav__inner { justify-content: center; padding: 14px 16px; }
+  .saihei-nav__brand img { height: 40px; }
+  .saihei-nav__links { justify-content: center; gap: 6px 22px; }
+  .saihei-nav__links a { font-size: 16px; }
+}
+
+/* Event details inside the accordions: a bit of space between paragraphs */
+.accordion-item__description p + p { margin-top: 0.8em; }

@@ -8,17 +8,20 @@ Keep that doc and this file in sync when the setup changes.
 ## Setup
 - Live: https://safeaiheidelberg.de, served by GitHub Pages from branch `main`, repo root. A push to `main` is live in 1–2 min.
 - Domain + DNS at INWX: 4 A + 4 AAAA records to GitHub Pages, `www` CNAME → safeaiheidelberg.github.io, TXT `_github-pages-challenge-safeaiheidelberg` (domain verification). Don't touch DNS without explicit permission.
-- Plain static HTML/CSS, no build step. Each page = folder with `index.html` (`/`, `/past-events/`, `/get-involved/`). Shared styles in `assets/style.css`.
+- Plain static HTML/CSS, no build step. Each page = folder with `index.html` (`/`, `/past-events/`, `/get-involved/`).
+- The live pages use the old Squarespace design (made from `drafts/squarespace/`): Squarespace CSS, fonts and images in `assets/css/`, `assets/fonts/`, `assets/img/`; our own additions (top nav bar etc.) in `assets/site.css`. Events are accordion items (`<li class="accordion-item">` – copy an existing one, give it the next number in its `button-…`/`dropdown-…` ids). The event lists sit in one auto-height grid row, so adding/removing items needs no layout changes.
+- `assets/style.css`, `assets/heidelberg.jpg`, `assets/safe-ai-heidelberg-wordmark.png` belong to the minimal design (`drafts/minimal/`, `drafts/index.html`) – keep them.
 - Never remove `CNAME` (custom domain) or `.nojekyll`.
 
 ## Versions / drafts
 - `main` root = public site. Experiments and redesigns go to `drafts/<name>/` and get a line in `drafts/index.html`.
 - Every draft page carries `<meta name="robots" content="noindex, nofollow">`; `robots.txt` disallows `/drafts/`. Drafts are public by link – nothing confidential.
+- `drafts/minimal/` is the plain version that was live 27–28 Nov 2026 (uses root `assets/style.css`).
 - `drafts/squarespace/` is a frozen reference snapshot of the old Squarespace page (Nov 2026). Don't edit its content. Scripts that made it: `tools/squarespace-snapshot/`.
 
 ## Content conventions
 - Site language English. Contact email: safeaiheidelberg@proton.me.
-- Events come from Luma (host profile luma.com/user/SAIHei). The profile list only renders in a browser – ask the user for individual event links, which can be fetched. Upcoming events on the home page (format: `D.M – Title`, meta line `time · room, address · extras`, short description in our own words, "Register on Luma" button); after the date, move them to `past-events/` (newest first, no register button).
+- Events come from Luma (host profile luma.com/user/SAIHei). The profile list only renders in a browser – ask the user for individual event links, which can be fetched. Upcoming events on the home page (accordion title `D.M. Title`; body: meta line `time · room, address · extras`, short description in our own words, "Register on Luma →" link); after the date, move them to `past-events/` (newest first, no register button).
 - Standing home-page entries: weekly SAIHei meetups (Thursdays 18:30, usually KIP, Im Neuenheimer Feld 227) and the AGI Strategy Fellowship status.
 - No tracking or external scripts; host images/fonts in the repo (web-sized, ideally <300 KB per photo).
 
