@@ -12,6 +12,7 @@ Keep that doc and this file in sync when the setup changes.
 - The live pages use the old Squarespace design (made from `drafts/squarespace/`): Squarespace CSS, fonts and images in `assets/css/`, `assets/fonts/`, `assets/img/`; our own additions (top nav bar etc.) in `assets/site.css`. Events are accordion items (`<li class="accordion-item">` – copy an existing one, give it the next number in its `button-…`/`dropdown-…` ids). The event lists sit in one auto-height grid row, so adding/removing items needs no layout changes.
 - `assets/style.css`, `assets/heidelberg.jpg`, `assets/safe-ai-heidelberg-wordmark.png` belong to the minimal design (`drafts/minimal/`, `drafts/index.html`) – keep them.
 - Never remove `CNAME` (custom domain) or `.nojekyll`.
+- Search engines / link previews: each live page's `<head>` has its own title, meta description, canonical URL and Open Graph/Twitter tags (preview image `assets/img/og-image.png`, green SAIHei logo). Favicons: `/favicon.ico`, `assets/img/favicon-192.png`, `apple-touch-icon.png` (the Squarespace favicons in `assets/img/favicon-*.webp` are EA Heidelberg's – don't use them). New public pages: copy these head tags and add the URL to `sitemap.xml`.
 
 ## Versions / drafts
 - `main` root = public site. Experiments and redesigns go to `drafts/<name>/` and get a line in `drafts/index.html`.
