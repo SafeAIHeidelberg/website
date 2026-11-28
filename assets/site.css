@@ -1,5 +1,8 @@
 /* Safe AI Heidelberg – additions on top of the Squarespace styles (assets/css/) */
 
+/* Page background: teal instead of white, so tall screens show teal below the photo */
+html, body { background-color: hsl(var(--accent-hsl, 189, 96%, 32%)); }
+
 /* Top navigation bar. Same teal as the text and the teal sections (Squarespace accent colour #0388a0). */
 .saihei-nav {
   background: hsl(var(--accent-hsl, 189, 96%, 32%));
