@@ -7,7 +7,7 @@ Keep that doc and this file in sync when the setup changes.
 
 ## Setup
 - Live: https://safeaiheidelberg.de, served by GitHub Pages from branch `main`, repo root. A push to `main` is live in 1–2 min.
-- Domain + DNS at INWX: 4 A + 4 AAAA records to GitHub Pages, `www` CNAME → safeaiheidelberg.github.io, TXT `_github-pages-challenge-safeaiheidelberg` (domain verification). Don't touch DNS without explicit permission.
+- Domain + DNS at INWX: 4 A + 4 AAAA records to GitHub Pages, `www` CNAME → safeaiheidelberg.github.io, TXT `_github-pages-challenge-safeaiheidelberg` (GitHub domain verification), TXT on the domain itself `google-site-verification=…` (Google Search Console, group's Google account). Keep both. Don't touch DNS without explicit permission.
 - Plain static HTML/CSS, no build step. Each page = folder with `index.html` (`/`, `/past-events/`, `/get-involved/`).
 - The live pages use the old Squarespace design (made from `drafts/squarespace/`): Squarespace CSS, fonts and images in `assets/css/`, `assets/fonts/`, `assets/img/`; our own additions (top nav bar etc.) in `assets/site.css`. Events are accordion items (`<li class="accordion-item">` – copy an existing one, give it the next number in its `button-…`/`dropdown-…` ids). The event lists sit in one auto-height grid row, so adding/removing items needs no layout changes.
 - `assets/style.css`, `assets/heidelberg.jpg`, `assets/safe-ai-heidelberg-wordmark.png` belong to the minimal design (`drafts/minimal/`, `drafts/index.html`) – keep them.
