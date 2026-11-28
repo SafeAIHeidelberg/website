@@ -1,8 +1,8 @@
 /* Safe AI Heidelberg – additions on top of the Squarespace styles (assets/css/) */
 
-/* Top navigation bar, styled like the old Squarespace "Get Involved" header */
+/* Top navigation bar. Same teal as the text and the teal sections (Squarespace accent colour #0388a0). */
 .saihei-nav {
-  background: #0b6979;
+  background: hsl(var(--accent-hsl, 189, 96%, 32%));
   color: #fff;
   font-family: 'Libre Baskerville', Georgia, serif;
   position: relative;
@@ -38,5 +38,7 @@
   .saihei-nav__links a { font-size: 16px; }
 }
 
-/* Event details inside the accordions: a bit of space between paragraphs */
+/* Event details inside the accordions: full width (Squarespace default was 70%) */
+.sqs-block-accordion[id] { --accordion-description-width: 100% !important; }
+/* a bit of space between paragraphs */
 .accordion-item__description p + p { margin-top: 0.8em; }

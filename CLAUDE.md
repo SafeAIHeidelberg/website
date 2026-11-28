@@ -21,7 +21,8 @@ Keep that doc and this file in sync when the setup changes.
 
 ## Content conventions
 - Site language English. Contact email: safeaiheidelberg@proton.me.
-- Events come from Luma (host profile luma.com/user/SAIHei). The profile list only renders in a browser – ask the user for individual event links, which can be fetched. Upcoming events on the home page (accordion title `D.M. Title`; body: meta line `time · room, address · extras`, short description in our own words, "Register on Luma →" link); after the date, move them to `past-events/` (newest first, no register button).
+- Events come from Luma (host profile luma.com/user/SAIHei). The profile list only renders in a browser – ask the user for individual event links, which can be fetched. Upcoming events on the home page (accordion title `D.M. Title`; body like the old Squarespace entries: first line `18:30 in Room …, Building (Address)`, extras like "(Pizza dinner included!)", `Register here: <luma link>`, blank line, then the description). Use the group's own event description as written (Squarespace text or Luma invitation) – don't paraphrase it; only shorten very long Luma invitations and adapt outdated bits (TBDs, deadlines). After the date, move events to `past-events/` (newest first, drop the register line).
+- Style: no "·" dots as separators; write like the group does (" - ", "in", line breaks). One teal everywhere: the Squarespace accent `hsl(var(--accent-hsl))` = #0388a0.
 - Standing home-page entries: weekly SAIHei meetups (Thursdays 18:30, usually KIP, Im Neuenheimer Feld 227) and the AGI Strategy Fellowship status.
 - No tracking or external scripts; host images/fonts in the repo (web-sized, ideally <300 KB per photo).
 
