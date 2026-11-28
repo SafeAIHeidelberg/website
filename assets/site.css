@@ -45,3 +45,23 @@ html, body { background-color: hsl(var(--accent-hsl, 189, 96%, 32%)); }
 .sqs-block-accordion[id] { --accordion-description-width: 100% !important; }
 /* a bit of space between paragraphs */
 .accordion-item__description p + p { margin-top: 0.8em; }
+
+/* Home page hero: logo on top, "Safe AI Heidelberg" centred below it */
+.saihei-hero-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  height: 100%;
+  padding: 8px 0 4px;
+  text-align: center;
+}
+.saihei-hero-brand__logo { width: 140px; height: auto; display: block; }
+.saihei-hero-brand__title { margin: 0; padding: 0; line-height: 0; width: 100%; }
+.saihei-hero-brand__title img { width: 100%; max-width: 620px; height: auto; display: inline-block; }
+@media (max-width: 767px) {
+  .saihei-hero-brand { gap: 14px; padding-bottom: 14px; }
+  .saihei-hero-brand__logo { width: 104px; }
+  .saihei-hero-brand__title img { max-width: 84%; }
+}
