@@ -1,0 +1,29 @@
+# Safe AI Heidelberg website – notes for Claude
+
+Full guide for humans and agents (setup, DNS, workflow, open to-dos):
+**Google Drive → Safe AI Heidelberg → 4 Outreach & Brand → Website → "Website – Setup & How-to"**
+https://docs.google.com/document/d/1O596Eg6RPVGE7HuGhhIhwiU9wHv70CnPsY-G7497JbE/edit
+Keep that doc and this file in sync when the setup changes.
+
+## Setup
+- Live: https://safeaiheidelberg.de, served by GitHub Pages from branch `main`, repo root. A push to `main` is live in 1–2 min.
+- Domain + DNS at INWX: 4 A + 4 AAAA records to GitHub Pages, `www` CNAME → safeaiheidelberg.github.io, TXT `_github-pages-challenge-safeaiheidelberg` (domain verification). Don't touch DNS without explicit permission.
+- Plain static HTML/CSS, no build step. Each page = folder with `index.html` (`/`, `/past-events/`, `/get-involved/`). Shared styles in `assets/style.css`.
+- Never remove `CNAME` (custom domain) or `.nojekyll`.
+
+## Versions / drafts
+- `main` root = public site. Experiments and redesigns go to `drafts/<name>/` and get a line in `drafts/index.html`.
+- Every draft page carries `<meta name="robots" content="noindex, nofollow">`; `robots.txt` disallows `/drafts/`. Drafts are public by link – nothing confidential.
+- `drafts/squarespace/` is a frozen reference snapshot of the old Squarespace page (Nov 2026). Don't edit its content. Scripts that made it: `tools/squarespace-snapshot/`.
+
+## Content conventions
+- Site language English. Contact email: safeaiheidelberg@proton.me.
+- Events come from Luma (host profile luma.com/user/SAIHei). The profile list only renders in a browser – ask the user for individual event links, which can be fetched. Upcoming events on the home page (format: `D.M – Title`, meta line `time · room, address · extras`, short description in our own words, "Register on Luma" button); after the date, move them to `past-events/` (newest first, no register button).
+- Standing home-page entries: weekly SAIHei meetups (Thursdays 18:30, usually KIP, Im Neuenheimer Feld 227) and the AGI Strategy Fellowship status.
+- No tracking or external scripts; host images/fonts in the repo (web-sized, ideally <300 KB per photo).
+
+## Working rules
+- Never delete files, branches or the repo, and don't change GitHub Pages settings, without the user's explicit permission.
+- Commit as "Safe AI Heidelberg <safeaiheidelberg@proton.me>", clear commit messages, push to `main`.
+- After pushing, verify the live page (fetch safeaiheidelberg.de). If the user sees an old version: browser cache, hard reload (Ctrl/Cmd+Shift+R).
+- Google Drive rules (from the Drive README): never delete/trash anything without explicit permission; new files go into the right folder, never the top level.
