@@ -1123,11 +1123,19 @@ system_desktop
       --skew-y: 0deg;
       --origin-x: 50%;
       --origin-y: 50%;
-      --block-transform: none;
+      /* SAIGE leaf: its visual weight sits above the image centre, so nudge it
+         down to line up optically with the Safe AI Germany text. */
+      --block-transform: translateY(6%);
 
       opacity: var(--opacity, 1);
       transform: var(--block-transform);
       transform-origin: var(--origin-x) var(--origin-y);
+    }
+    @media (max-width: 767px) {
+      /* Mobile: logo sits above the text; match the SAIHei logo's gap. */
+      .fe-block-yui_3_17_2_1_1793110498875_27849 {
+        --block-transform: translateY(20%);
+      }
     }
   </style><style class="transform-overrides-vars">
 </style>
