@@ -18,6 +18,7 @@ Keep that doc and this file in sync when the setup changes.
 - `main` root = public site. Experiments and redesigns go to `drafts/<name>/` and get a line in `drafts/index.html`.
 - Every draft page carries `<meta name="robots" content="noindex, nofollow">`; `robots.txt` disallows `/drafts/`. Drafts are public by link – nothing confidential.
 - `drafts/minimal/` is the plain version that was live 27–28 Nov 2026 (uses root `assets/style.css`).
+- `drafts/redesign-1/` (Dec 2026) is a complete redesign modelled on safeaigermany.org, for the organizers to discuss: pages home, events, get-involved, about; self-contained (own `assets/site.css`, self-hosted Newsreader + IBM Plex Sans in `assets/fonts/`, images in `assets/img/`); events are `<details class="cal-item">` with a date tile. Event content is a snapshot as of 10 Dec 2026 (the daily event sync only updates the live pages). Work on it on branch `redesign-1`.
 - `drafts/squarespace/` is a frozen reference snapshot of the old Squarespace page (Nov 2026). Don't edit its content. Scripts that made it: `tools/squarespace-snapshot/`.
 
 ## Content conventions
